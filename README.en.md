@@ -14,7 +14,7 @@ The compatible build is Telegram WebK 2.3 (687). That line sits at the bottom of
 
 ## Demonstration
 
-[The username field](docs/demo.mp4)
+https://github.com/user-attachments/assets/77d9ee5d-e6ff-44b4-8bc0-68933640495c
 
 The recording is the Telegram Web step. Names are typed into the field one after another, and the label answers: available, already taken, for sale, or invalid. Save is not pressed.
 
