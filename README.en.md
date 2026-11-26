@@ -12,6 +12,16 @@ The check does not press save. When it finishes, the field is put back to the pr
 
 The compatible build is Telegram WebK 2.3 (687). That line sits at the bottom of Settings in the window the program opens. A different build stops the check before the username field is touched.
 
+## Demonstration
+
+[The username field](docs/demo.mp4)
+
+The recording is the Telegram Web step. Names are typed into the field one after another, and the label answers: available, already taken, for sale, or invalid. Save is not pressed.
+
+The recording is the second step of a combined check. First the open pages on `t.me` and Fragment drop names that are already taken or already for sale. Those pages do not need an application token. An empty page does not mean the name is free: the field reads the names that remain, as in the recording.
+
+The same field can be asked immediately, without the pages. `python check.py name` does that. In both cases the answer comes from the field.
+
 ## Install
 
 Google Chrome has to be installed.
